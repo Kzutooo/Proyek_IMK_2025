@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Explorers - Jelajahi Alam Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Mountain Explorers Logo" class="logo-image">
+            <span class="logo-text">Mountain Explorers</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="education.html">Edukasi</a></li>
+            <li><a href="community.html">Komunitas</a></li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="slider" id="hero-slider">
+            <!-- Slides will be injected by JS -->
+        </div>
+        <div class="hero-content">
+            <h1>Jelajahi Keindahan Gunung Indonesia</h1>
+            <p>Temukan destinasi pendakian terbaik dan bergabunglah dengan komunitas pecinta alam.</p>
+
+        </div>
+    </section>
+
+    <!-- Recommendation Section -->
+    <section class="recommendations" style="padding: 4rem 5%; background-color: var(--card-bg);">
+        <h2 class="section-title">Rekomendasi Pendakian</h2>
+        <div class="recommendation-tabs">
+            <button class="tab-btn active" onclick="filterRecommendations('Pemula')">Pemula</button>
+            <button class="tab-btn" onclick="filterRecommendations('Menengah')">Menengah</button>
+            <button class="tab-btn" onclick="filterRecommendations('Ahli')">Ahli</button>
+        </div>
+        <div class="destinations-grid" id="recommendation-grid">
+            <!-- Recommended items will be injected by JS -->
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <h2 class="section-title">Destinasi Populer</h2>
+
+        <!-- Search & Filter Controls -->
+        <div class="filter-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Cari gunung...">
+            </div>
+            <div class="filter-group">
+                <select id="level-filter">
+                    <option value="all">Semua Level</option>
+                    <option value="Mudah">Pemula (Mudah)</option>
+                    <option value="Sedang">Menengah (Sedang)</option>
+                    <option value="Sulit">Ahli (Sulit)</option>
+                </select>
+                <select id="region-filter">
+                    <option value="all">Semua Wilayah</option>
+                    <option value="Jawa Timur">Jawa Timur</option>
+                    <option value="Jawa Tengah">Jawa Tengah</option>
+                    <option value="Jawa Barat">Jawa Barat</option>
+                    <option value="Luar Jawa">Luar Jawa</option>
+                </select>
+            </div>
+        </div>
+        <div class="destinations-grid" id="destinations-grid">
+            <!-- Items will be injected by JS -->
+        </div>
+        <div class="pagination" id="pagination">
+            <!-- Pagination buttons will be injected by JS -->
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">Fitur Unggulan</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                <h3>Kelengkapan Informasi</h3>
+                <p>Informasi detail yang lengkap dan terpercaya untuk setiap rute pendakian.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>Navigasi Jalur</h3>
+                <p>Peta offline disertai penanda pos untuk memandu perjalanan Anda.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-kit-medical"></i></div>
+                <h3>Edukasi Keselamatan</h3>
+                <p>Video, ilustrasi, dan panduan P3K untuk kondisi darurat.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-users"></i></div>
+                <h3>Forum Komunitas</h3>
+                <p>Tanya jawab dan berbagi pengalaman dengan pendaki lain.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-clipboard-check"></i></div>
+                <h3>Checklist Perlengkapan</h3>
+                <p>Rekomendasi perlengkapan sesuai gunung dan tingkat kesulitan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mountain Explorers</h4>
+                <p>Platform komunitas pendaki gunung di Indonesia. Mari jaga alam bersama.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="education.html">Edukasi</a></li>
+                    <li><a href="community.html">Komunitas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Hubungi Kami</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@mountainexplorers.id</li>
+                    <li><i class="fas fa-phone"></i> +62 853 3033 1290</li>
+                    <li><i class="fab fa-instagram"></i> @mountainexplorers</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Mountain Explorers. Kelompok 5.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Mountain Details -->
+    <div id="mountain-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-info">
+                    <img id="modal-image" src="" alt="Mountain Image">
+                    <h2 id="modal-title">Name</h2>
+                    <p id="modal-desc">Description</p>
+                    <div class="modal-stats">
+                        <div class="stat-item"><i class="fas fa-mountain"></i> <span id="modal-height">Height</span>
+                        </div>
+                        <div class="stat-item"><i class="fas fa-ruler-vertical"></i> <span
+                                id="modal-distance">Distance</span></div>
+                        <div class="stat-item"><i class="fas fa-clock"></i> <span id="modal-time">Time</span></div>
+                        <div class="stat-item"><i class="fas fa-tag"></i> <span id="modal-price">Price</span></div>
+                    </div>
+                    <div class="modal-rules">
+                        <h3><i class="fas fa-exclamation-circle"></i> Peraturan & Tips</h3>
+                        <ul id="modal-rules-list"></ul>
+                    </div>
+                    <div id="weather-widget" class="weather-widget">
+                        <h3><i class="fas fa-cloud-sun"></i> Cuaca Terkini</h3>
+                        <p id="weather-info">Memuat data cuaca...</p>
+                    </div>
+                </div>
+                <div class="modal-map">
+                    <h3><i class="fas fa-map-marked-alt"></i> Peta Lokasi</h3>
+                    <div class="map-container">
+                        <iframe id="modal-map-frame" width="100%" height="100%" frameborder="0" style="border:0"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

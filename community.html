@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas - Mountain Explorers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Mountain Explorers Logo" class="logo-image">
+            <span class="logo-text">Mountain Explorers</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="education.html">Edukasi</a></li>
+            <li><a href="community.html" class="active">Komunitas</a></li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="slider">
+            <div class="slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1920&q=80');">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1>Komunitas Pendaki</h1>
+            <p>Bergabunglah dengan ribuan pendaki lainnya, berbagi cerita, dan temukan teman perjalanan baru.</p>
+        </div>
+    </section>
+
+    <section class="destinations">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            <h2 class="section-title">Kegiatan Terbaru</h2>
+
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="card-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1523592121529-f6dde35f079e?auto=format&fit=crop&w=800&q=80')">
+                    </div>
+                    <div class="card-content">
+                        <h3>Gathering Nasional 2024</h3>
+                        <p>Kumpul bareng pendaki se-Indonesia di Gunung Prau. Sharing session, live music, dan
+                            doorprize.</p>
+                        <div class="card-info" style="margin-top: 1rem;">
+                            <span><i class="far fa-calendar"></i> 12 Des 2024</span>
+                            <span><i class="fas fa-users"></i> 500+ Peserta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="card-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1520962922320-2038eebab146?auto=format&fit=crop&w=800&q=80')">
+                    </div>
+                    <div class="card-content">
+                        <h3>Operasi Bersih Gunung</h3>
+                        <p>Aksi nyata membersihkan jalur pendakian Gunung Gede Pangrango dari sampah plastik.</p>
+                        <div class="card-info" style="margin-top: 1rem;">
+                            <span><i class="far fa-calendar"></i> 15 Jan 2025</span>
+                            <span><i class="fas fa-users"></i> 100 Relawan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <h2 class="section-title">Bergabung Sekarang</h2>
+                <p style="margin-bottom: 2rem;">Dapatkan akses ke forum diskusi, event eksklusif, dan merchandise
+                    menarik.</p>
+                <a href="#" id="join-btn" class="cta-button">Daftar Anggota</a>
+            </div>
+
+            <!-- Forum Section (Initially Hidden) -->
+            <div id="forum-section" style="display: none; margin-top: 4rem; text-align: left;">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                    <div>
+                        <h2 style="font-size: 2rem; color: var(--primary-color);">Forum Komunitas</h2>
+                        <p id="user-greeting" style="color: var(--text-light);">Halo, Pendaki!</p>
+                    </div>
+                    <button id="create-post-btn" class="cta-button" style="padding: 0.8rem 1.5rem; font-size: 1rem;">
+                        <i class="fas fa-plus"></i> Buat Postingan
+                    </button>
+                </div>
+
+                <!-- Filters -->
+                <div class="forum-filters" style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+                    <button class="filter-chip active" data-filter="all">Semua</button>
+                    <button class="filter-chip" data-filter="diskusi">Diskusi</button>
+                    <button class="filter-chip" data-filter="partner">Cari Teman</button>
+                </div>
+
+                <!-- Posts Container -->
+                <div id="posts-container" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <!-- Posts populated by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mountain Explorers</h4>
+                <p>Platform komunitas pendaki gunung di Indonesia. Mari jaga alam bersama.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="education.html">Edukasi</a></li>
+                    <li><a href="community.html">Komunitas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Hubungi Kami</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@mountainexplorers.id</li>
+                    <li><i class="fas fa-phone"></i> +62 853 3033 1290</li>
+                    <li><i class="fab fa-instagram"></i> @mountainexplorers</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Mountain Explorers. Kelompok 5.</p>
+        </div>
+    </footer>
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <div class="modal-header">
+                <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Selamat Datang!</h2>
+                <p>Masukkan nama Anda untuk bergabung ke dalam komunitas.</p>
+            </div>
+            <div class="modal-body">
+                <form id="login-form">
+                    <input type="text" id="username-input" placeholder="Nama Panggilan" required
+                        style="width: 100%; padding: 0.8rem; margin: 1.5rem 0; border: 1px solid #ccc; border-radius: 8px;">
+                    <button type="submit" class="cta-button" style="width: 100%;">Masuk Komunitas</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div id="create-post-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn post-close">&times;</span>
+            <div class="modal-header">
+                <h2 style="color: var(--primary-color);">Buat Postingan Baru</h2>
+            </div>
+            <div class="modal-body">
+                <form id="create-post-form" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <select id="post-type" required
+                        style="padding: 0.8rem; border-radius: 8px; border: 1px solid #ccc;">
+                        <option value="diskusi">Diskusi Umum</option>
+                        <option value="partner">Cari Teman Mendaki</option>
+                    </select>
+
+                    <div id="partner-fields" style="display: none; gap: 1rem; flex-direction: column;">
+                        <input type="text" id="post-destination" placeholder="Tujuan Gunung (Cth: Semeru)"
+                            style="padding: 0.8rem; border-radius: 8px; border: 1px solid #ccc;">
+                        <input type="date" id="post-date"
+                            style="padding: 0.8rem; border-radius: 8px; border: 1px solid #ccc;">
+                    </div>
+
+                    <textarea id="post-content" rows="4" placeholder="Tuliskan sesuatu..." required
+                        style="padding: 0.8rem; border-radius: 8px; border: 1px solid #ccc; font-family: inherit;"></textarea>
+
+                    <button type="submit" class="cta-button">Posting</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi - Mountain Explorers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Mountain Explorers Logo" class="logo-image">
+            <span class="logo-text">Mountain Explorers</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang</a></li>
+            <li><a href="education.html" class="active">Edukasi</a></li>
+            <li><a href="community.html">Komunitas</a></li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="slider">
+            <div class="slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1920&q=80');">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1>Edukasi Pendakian</h1>
+            <p>Belajar cara mendaki yang aman, nyaman, dan bertanggung jawab.</p>
+        </div>
+    </section>
+
+    <section class="destinations">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            <h2 class="section-title">Tips & Panduan</h2>
+
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="card-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80')">
+                    </div>
+                    <div class="card-content">
+                        <h3>Persiapan Fisik</h3>
+                        <p>Latihan fisik yang tepat sebelum mendaki gunung untuk menghindari cedera dan kelelahan.</p>
+                        <a href="#" id="physical-btn"
+                            style="color: var(--primary-color); display: inline-block; margin-top: 1rem;">Baca
+                            Selengkapnya</a>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="card-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1537905569824-f89f14cceb68?auto=format&fit=crop&w=800&q=80')">
+                    </div>
+                    <div class="card-content">
+                        <h3>Perlengkapan Wajib</h3>
+                        <p>Daftar perlengkapan yang wajib dibawa saat mendaki gunung (Standard Safety Gear).</p>
+                        <a href="#" id="gear-btn"
+                            style="color: var(--primary-color); display: inline-block; margin-top: 1rem;">Baca
+                            Selengkapnya</a>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="card-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&w=800&q=80')">
+                    </div>
+                    <div class="card-content">
+                        <h3>Modul Edukasi Keselamatan & First Aid</h3>
+                        <p>Video, ilustrasi, dan simulasi penanganan darurat untuk keselamatan pendakian.</p>
+                        <a href="#" id="safety-btn"
+                            style="color: var(--primary-color); display: inline-block; margin-top: 1rem;">Baca
+                            Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mountain Explorers</h4>
+                <p>Platform komunitas pendaki gunung di Indonesia. Mari jaga alam bersama.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="education.html">Edukasi</a></li>
+                    <li><a href="community.html">Komunitas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Hubungi Kami</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@mountainexplorers.id</li>
+                    <li><i class="fas fa-phone"></i> +62 853 3033 1290</li>
+                    <li><i class="fab fa-instagram"></i> @mountainexplorers</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Mountain Explorers. Kelompok 5.</p>
+        </div>
+    </footer>
+
+    <!-- Physical Preparation Modal -->
+    <div id="physical-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn physical-close">&times;</span>
+            <div class="modal-header"
+                style="margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+                <h2 style="color: var(--primary-color);">Latihan Fisik Pendakian</h2>
+                <p style="color: var(--text-light);">Persiapkan tubuhmu agar prima saat mendaki.</p>
+            </div>
+            <div class="modal-body" style="display: block;">
+                <div class="exercises-grid" id="exercises-list"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                    <!-- Content populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gear Checklist Modal -->
+    <div id="gear-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn gear-close">&times;</span>
+            <div class="modal-header"
+                style="margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h2 style="color: var(--primary-color);">Ceklis Perlengkapan</h2>
+                    <p style="color: var(--text-light);">Pastikan tidak ada yang tertinggal.</p>
+                </div>
+                <div class="filter-group">
+                    <select id="gear-level-filter"
+                        style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid #ccc;">
+                        <option value="all">Semua Level</option>
+                        <option value="Mudah">Pemula (Gunung Mudah)</option>
+                        <option value="Sedang">Menengah (Gunung Sedang)</option>
+                        <option value="Sulit">Ahli (Gunung Sulit)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-body" style="display: block;">
+                <div class="gear-list-container" id="gear-list"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                    <!-- Content populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Safety & First Aid Modal -->
+    <div id="safety-modal" class="modal">
+        <div class="modal-content safety-content">
+            <span class="close-btn safety-close">&times;</span>
+            <div class="modal-header"
+                style="margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+                <h2 style="color: var(--primary-color);">Modul Keselamatan & First Aid</h2>
+                <p style="color: var(--text-light);">Panduan visual dan simulasi untuk kondisi darurat.</p>
+            </div>
+            <div class="modal-body" style="display: block;">
+                <div class="safety-module-grid" id="safety-module-content"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <!-- Content populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
